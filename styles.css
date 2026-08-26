@@ -19,12 +19,14 @@ h3 {
 h1 {
   font-size: 96px;
   font-family: var(--heading-font-family);
-
+  text-decoration: italic;
 }
 
 h2 {
   font-size: 48px;
   font-family: var(--heading-font-family);
+  text-decoration: italic;
+
 }
 
 h3 {
